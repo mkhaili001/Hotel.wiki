@@ -7,3 +7,4 @@ Para ejecutar este proyecto localmente necesitas:
 - MySQL Server 8.x
 - IDE Java (Eclipse, IntelliJ, NetBeans)
 - Navegador Web Actualizado
+
