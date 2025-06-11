@@ -11,5 +11,5 @@ Aquí encontrarás toda la información necesaria para comprender, instalar y co
 - [Instalación y ejecución](./Instalacion-y-ejecucion)
 - [Base de datos](./Base-de-datos)
 - [Descripción de funcionalidades](./Funcionalidades)
-- [Guía para desarrolladores](./Guia-para-desarrolladores)
+- [Guía para desarrolladores](https://github.com/mkhaili001/Hotel/wiki/Guia%E2%80%90para%E2%80%90desarrolladores)
 - [Licencia](https://github.com/mkhaili001/Hotel/wiki/Licencia)
