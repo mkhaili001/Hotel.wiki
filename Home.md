@@ -12,4 +12,4 @@ Aquí encontrarás toda la información necesaria para comprender, instalar y co
 - [Base de datos](./Base-de-datos)
 - [Descripción de funcionalidades](./Funcionalidades)
 - [Guía para desarrolladores](./Guia-para-desarrolladores)
-- [Licencia](./Licencia)
+- [Licencia](https://github.com/mkhaili001/Hotel/wiki/Licencia)
