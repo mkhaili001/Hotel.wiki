@@ -4,7 +4,7 @@ Este proyecto sigue una arquitectura típica de aplicaciones Java EE.
 
 HotelNova/
 ├── src/
-│ └── com.ipartek.servlets/
+│ └── com.hotel.servlets/
 ├── WebContent/
 │ ├── *.jsp
 │ ├── css/
