@@ -7,7 +7,7 @@ Aquí encontrarás toda la información necesaria para comprender, instalar y co
 ## 📖 Índice
 
 - [Requisitos del sistema](https://github.com/mkhaili001/Hotel/wiki/Requisitos%E2%80%90del%E2%80%90sistema)
-- [Estructura del proyecto](./Estructura-del-proyecto)
+- [Estructura del proyecto](https://github.com/mkhaili001/Hotel/wiki/Estructura%E2%80%90del%E2%80%90proyecto)
 - [Instalación y ejecución](./Instalacion-y-ejecucion)
 - [Base de datos](./Base-de-datos)
 - [Descripción de funcionalidades](./Funcionalidades)
