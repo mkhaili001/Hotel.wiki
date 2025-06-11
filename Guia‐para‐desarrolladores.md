@@ -1,4 +1,4 @@
-# 👨‍💻 Guía para desarrolladores
+# Guía para desarrolladores
 
 ## Patrón MVC
 
