@@ -10,6 +10,6 @@ Aquí encontrarás toda la información necesaria para comprender, instalar y co
 - [Estructura del proyecto](https://github.com/mkhaili001/Hotel/wiki/Estructura%E2%80%90del%E2%80%90proyecto)
 - [Instalación y ejecución](https://github.com/mkhaili001/Hotel/wiki/Instalacion%E2%80%90y%E2%80%90ejecucion)
 - [Base de datos](./Base-de-datos)
-- [Descripción de funcionalidades](./Funcionalidades)
+- [Descripción de funcionalidades](https://github.com/mkhaili001/Hotel/wiki/Funcionalidades)
 - [Guía para desarrolladores](https://github.com/mkhaili001/Hotel/wiki/Guia%E2%80%90para%E2%80%90desarrolladores)
 - [Licencia](https://github.com/mkhaili001/Hotel/wiki/Licencia)
