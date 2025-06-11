@@ -9,6 +9,5 @@ HotelNova/
 │ ├── *.jsp
 │ ├── css/
 │ └── WEB-INF/
-├── Hotel.sql
+├── hotel_nova.sql
 ├── README.md
-
